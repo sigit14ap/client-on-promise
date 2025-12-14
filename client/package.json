@@ -1,0 +1,16 @@
+{
+    "name": "silentmode-client",
+    "version": "1.0.0",
+    "description": "Silentmode test client",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "socket.io-client": "^4.8.1"
+    }
+}
